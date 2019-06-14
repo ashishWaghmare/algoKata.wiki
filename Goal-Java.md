@@ -28,9 +28,16 @@ Practice session on access across different package,
 
 
 ***
-1. Collections: List, Set, Map, D-queue, integrated scenario-based practice. Collection and object, sort, collections algorithms, Iterator and Iterable.
-
-
+### Collections
+1. List
+1. Set
+1. Map
+1. D-queue
+1. integrated scenario-based practice. 
+1. Collection and object
+1. sort
+1. collections algorithms
+1. Iterator and Iterable.
 ***
 
 1. IO Stream
@@ -49,7 +56,6 @@ Practice
 1. Exception Handling
 Practice on collections and objects
 
-
 ***
 ### Other Tools
 1. JUnit 
@@ -59,20 +65,16 @@ Practice on collections and objects
 ### JDBC
 
 1. Dao
-1. Connection Object 
+1. Connection Object
 1. statement
-1. prepared statement 
+1. prepared statement
 1. callable statement
-1. scrollable 
-1. transaction management 
+1. scrollable
+1. transaction management
 1. concurrence control 
-
 1. Mini project  
-
-
 ***
-
-
+### Web Server
 
 1. What is Server-side Programming?
 1. Introduction to Servlets
@@ -86,6 +88,7 @@ Practice on collections and objects
 
 
 ***
+### JSP
 
 1. Introduction to JSP
 1. JSP Life Cycle
@@ -97,10 +100,9 @@ Practice on collections and objects
 1. Expression Language 
 1. Resource Bundling
 
-
 ***
 
-	
+### Core Spring
 1. Introduction to Modules of Spring
 1. Core Module
 1. Introduction to IOC
@@ -108,7 +110,6 @@ Practice on collections and objects
 1. Dependency Injection
 1. Setter Injection
 1. Constructor Injection
-
 1. Injecting Primitive Data types and Collections 
 1. Auto wiring
 1. Alias Names
@@ -122,6 +123,7 @@ Practice on collections and objects
 1. AOP(Aspect, advise, join point, cross cut)
 
 ***
+
 ### Spring MVC 
 
 1. Introduction
@@ -142,13 +144,13 @@ Practice on collections and objects
 ***
 ### ORM & Hibernate (annotation based)
 1. What is ORM and Hibernate Architecture
-1. Session, Session Factory, Config Files etc.
+1. Session, Session Factory, Config Files, etc.
 1. Object Lifecycle in Hibernate
 1. CRUD operations using Session methods.
 1. Hibernate and collections
 1. Hibernate Query Language (HQL)
 1. Joins in Hibernate
-1. Table per class , sub class ,  concrete class
+1. Table per class, subclass, concrete class
 1. Association Mapping
 1. one to one
 1. one to many
@@ -156,9 +158,7 @@ Practice on collections and objects
 1. many to many
 1. Transactions Management with Hibernate
 
-
 ***
-
 ### Spring Boot 
 
 1. Introduction
@@ -169,11 +169,7 @@ Practice on collections and objects
 1. Spring Boot Actuator
 1. Configure a Spring Boot Web Application
 
-
 ***
-
-
-
 ### Microservices
 
 1. Introduction
@@ -182,7 +178,6 @@ Practice on collections and objects
 1. Building Microservices with Spring Boot
 1. Microservices Ecosystem & Tools like Eureka, Spring Cloud
  
-
 ***
 
 ### Sonar
