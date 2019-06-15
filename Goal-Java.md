@@ -41,7 +41,7 @@ Practice session on access across different package,
 ***
 
 1. IO Stream
-1.serialization
+1. serialization
 1. de-serialization, 
 1. read-write of text data, 
 1. binary data,
