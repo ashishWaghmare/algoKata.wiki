@@ -35,6 +35,8 @@ Arrats.stream(emps).filter().map.sorter().forEach()
 Ordered vs Unordered
 
 Collection >  Iterators > Stream
+Collection :: parallelStream
+Strema:: parallel
 
 | add |iterate  |   internal iteration |
 |remove|-|-|
