@@ -1,3 +1,4 @@
+
 ## Functional Interface
 
 ### Before Java 8
