@@ -15,10 +15,11 @@ Async Framework
 
 Managed Runtime Programmes
 
-## Important Concepts
 ### Monitor Objects
-### ReentrantLock
-### ReentrantReadWriteLock
+
+## Locks
+#### ReentrantLock
+#### ReentrantReadWriteLock
 
 
 ### Semaphore
