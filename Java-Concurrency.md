@@ -3,16 +3,29 @@ Hardware is not increasing vertically and is more increasing horizontally. Hence
 
 We do concurrency to improve Performance 
 
-Application
-Additional Language
-Thread & Synchronization Packages
-JVM
-System Lib
-HW
+* Application
+* Additional Language
+* Thread & Synchronization Packages
+* JVM
+* System Lib
+* HW
 
 POSIX -> JNI -> Java Threads
 Async Framework
 
 Managed Runtime Programmes
+
+## Important Concepts
+### Monitor Objects
+### ReentrantLock
+### ReentrantReadWriteLock
+
+
+### Semaphore
+Train Track
+  Binary
+  Countdown
+
+## Executor Service
 
 ## Fork-Join
